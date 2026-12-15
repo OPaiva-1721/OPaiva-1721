@@ -1,46 +1,57 @@
-<!-- ✨ Header animado -->
+<!-- ✨ Boot sequence -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=650&lines=Hey+there%2C+I'm+Gabryel+Paiva!;Full+Stack+Engineer+%7C+Tech+Explorer+%7C+Problem+Solver;Building+Ideas+that+Learn+and+Evolve+💡" alt="Typing intro" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=26&duration=2200&pause=1200&color=5BF2A0&center=true&vCenter=true&width=720&lines=PAIVA-1721+%E2%9C%93+SYSTEM+READY;Gabryel+Paiva+Neves+%E2%80%94+Desenvolvedor+de+Software;Jogador+1%2C+aperte+start." alt="Boot sequence" />
 </h1>
 
-<h3 align="center">🚀 Software Engineer | Full Stack Developer | Systems Thinker</h3>
+<p align="center">
+  <em>"O portfólio é um console que não existe. Entre e escolha um disco."</em>
+</p>
 
 <p align="center">
-  <em>"I don’t just write code — I engineer digital ecosystems that make sense."</em>
+  <a href="https://portifolio-orcin-mu.vercel.app/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20LIGAR%20O%20CONSOLE-FF4B3E?style=for-the-badge&labelColor=0B1450" height="34" alt="Abrir portfólio"/>
+  </a>
 </p>
 
 ---
 
-<!-- ⚙️ Tech stack com efeito neon -->
-<h2 align="center">💡 Tech Arsenal</h2>
+<h2 align="center">⎇ Unidades de disco</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/A-Recompila%C3%A7%C3%A3o%20de%20PS3-FF9A3C?style=for-the-badge&labelColor=0B1450" height="28"/>
+  <img src="https://img.shields.io/badge/B-Automa%C3%A7%C3%A3o%20com%20IA-4FE0D2?style=for-the-badge&labelColor=0B1450" height="28"/>
+  <img src="https://img.shields.io/badge/C-Apps%20de%20ponta%20a%20ponta-FF6FB5?style=for-the-badge&labelColor=0B1450" height="28"/>
+</p>
+
+---
+
+<h2 align="center">▣ Equipamento — Jogador 1</h2>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,dotnet,nextjs,react,nodejs,flutter,py,spring,mysql,postgresql&theme=dark" height="55" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,dotnet,nextjs,react,nodejs,flutter,py,spring,mysql,postgresql&theme=dark" height="55" alt="Stack" />
 </div>
 
 ---
 
-<!-- 🔗 Redes sociais com estilo e coerência visual -->
-<h2 align="center">🌐 Connect with me</h2>
-<div align="center">
+<h2 align="center">◆ Jogador 2 — Conectar</h2>
+<p align="center">
   <a href="https://www.linkedin.com/in/gabryel-paiva-17a21g" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30"/>
+    <img src="https://img.shields.io/badge/LinkedIn-2B3FC4?style=for-the-badge&logo=linkedin&logoColor=EEF0F6&labelColor=0B1450" height="30"/>
   </a>
   <a href="https://wa.me/5544998727549" target="_blank">
-    <img src="https://img.shields.io/badge/Whatsapp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="30"/>
+    <img src="https://img.shields.io/badge/WhatsApp-5BF2A0?style=for-the-badge&logo=whatsapp&logoColor=0B1450&labelColor=0B1450" height="30"/>
   </a>
   <a href="https://instagram.com/o_paiva06/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-FF007F?style=for-the-badge&logo=instagram&logoColor=white" height="30"/>
+    <img src="https://img.shields.io/badge/Instagram-FF6FB5?style=for-the-badge&logo=instagram&logoColor=EEF0F6&labelColor=0B1450" height="30"/>
   </a>
   <a href="mailto:gabryelpaiva123@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30"/>
+    <img src="https://img.shields.io/badge/Email-FF4B3E?style=for-the-badge&logo=gmail&logoColor=EEF0F6&labelColor=0B1450" height="30"/>
   </a>
-</div>
+</p>
 
 ---
-<!-- 💬 Mensagem final -->
+
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&color=00FFBB&lines=Let's+build+the+future+bit+by+bit+💬" alt="Ending message" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=A9B6F2&center=true&vCenter=true&width=600&lines=%24%20status%3A%20pronto%20para%20o%20pr%C3%B3ximo%20disco." alt="Status" />
 </div>
 
-<!-- 🚀 Pequeno easter egg -->
-<p align="center"><em>"You either die a junior dev, or live long enough to become a senior."</em></p>
+<p align="center"><sub><em>PAIVA-1721 · composto em ultramar</em></sub></p>
