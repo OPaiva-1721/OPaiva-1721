@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Desenvolvedor de software</strong> &nbsp;·&nbsp; Toledo, Paraná &nbsp;·&nbsp;
-  <a href="https://insidesistemas.com.br/">Inside Sistemas</a>
+  <a href="https://github.com/BarberFoundation">BarberFoundation</a>
 </p>
 
 <p align="center">
@@ -43,9 +43,9 @@
       <sub><code>2026 · experimental</code></sub>
     </td>
     <td valign="top" width="420">
-      <a href="https://insidesistemas.com.br/"><strong>Automação com IA</strong></a><br/>
-      <sub>Agentes e fluxos que reduzem retrabalho no backoffice.</sub><br/>
-      <sub><code>Inside Sistemas</code></sub>
+      <a href="https://github.com/BarberFoundation/baber-plataform"><strong>baber-plataform</strong></a><br/>
+      <sub>Plataforma da BarberFoundation em TypeScript.</sub><br/>
+      <sub><code>BarberFoundation</code></sub>
     </td>
   </tr>
 </table>
