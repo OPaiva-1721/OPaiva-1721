@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <em>Automação &amp; IA no dia a dia · por conta própria, recompilo jogos de PlayStation 3 pra rodarem nativos no PC — sem emulador.</em>
+  <em>Automação &amp; IA no dia a dia · por conta própria, recompilo jogos consoles pra rodarem nativos no PC — sem emulador.</em>
 </p>
 
 <h3 align="center">⎇ &nbsp; Stack</h3>
