@@ -38,7 +38,7 @@
 <table align="center">
   <tr>
     <td valign="top" width="420">
-      <a href="https://portifolio-orcin-mu.vercel.app/"><strong>Naruto Storm Recomp</strong></a><br/>
+      <a href="https://github.com/OPaiva-1721/naruto-storm-recomp.git"><strong>Naruto Storm Recomp</strong></a><br/>
       <sub>Um jogo de PS3 que abre direto no Windows, sem emulador.</sub><br/>
       <sub><code>2026 · experimental</code></sub>
     </td>
