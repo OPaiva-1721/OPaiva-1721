@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <em>Automação &amp; IA na Inside Sistemas · engenharia reversa e recompilação estática (PS3 → x64).</em>
+  <em>Automação &amp; IA · engenharia reversa e recompilação estática (PS3 → x64).</em>
 </p>
 
 <h3 align="center">⎇ &nbsp; Stack</h3>
